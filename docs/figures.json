@@ -23,5 +23,5 @@
   "ontology_row_count": 26,
   "tool_method_count": 11,
   "ontology_outside_count": 1,
-  "ontology_alt": "Sprucewood ranks 2 of 24 in phylo (Combined 85.9, SOTA baseline 82.4). It uses 11 ontology methods; 1 are outside the reference library (1 published in field)."
+  "ontology_alt": "Sprucewood ranks 2 of 24 in phylo (Combined 85.9, SOTA baseline 82.4). It uses 11 ontology methods; 1 is outside the reference library (1 published in field)."
 }

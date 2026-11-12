@@ -42,7 +42,7 @@ These risks remain in the frozen source.
 
 ## Design compared with established tools
 
-![Sprucewood ranks 2 of 24 in phylo (Combined 85.9, SOTA baseline 82.4). It uses 11 ontology methods; 1 are outside the reference library (1 published in field).](docs/ontology.svg)
+![Sprucewood ranks 2 of 24 in phylo (Combined 85.9, SOTA baseline 82.4). It uses 11 ontology methods; 1 is outside the reference library (1 published in field).](docs/ontology.svg)
 
 *Figure 2. Sprucewood beside the established phylo tools. Top: rank and the three scores (0–100); a dark tick on each bar marks the SOTA baseline (Leading SOTA tools). Below: the ontology methods each tool uses, mapped by an LLM onto a draft ontology, and S, their method-level similarity to Sprucewood. Shared methods show design resemblance, not copying, quality or novelty; a method outside the reference library can still be published or textbook.*
 
