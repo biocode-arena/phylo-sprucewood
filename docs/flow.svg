@@ -68,8 +68,8 @@
 <rect x="16" y="582" width="448" height="107" fill="#ffffff" stroke="#c3ccd2" rx="6" stroke-dasharray="4 3"/>
 <text x="28" y="601.96" font-size="11" fill="#56657a" font-weight="600">If ≥4 taxa</text>
 <text x="28" y="624.04" font-size="14" fill="#202c3a" font-weight="600">Compress weighted patterns</text>
-<text x="28" y="644.32" font-size="12" fill="#56657a">Merge paired-hash patterns; try float above 60 % RAM or 10 GB; thin</text>
-<text x="28" y="659.32" font-size="12" fill="#56657a">above 80 % RAM, keeping ≥100.</text>
+<text x="28" y="644.32" font-size="12" fill="#56657a">Merge by hash pairs; try single precision above 60 % RAM or 10 GB;</text>
+<text x="28" y="659.32" font-size="12" fill="#56657a">thin above 80 % RAM, keep ≥100 patterns.</text>
 <text x="28" y="673.96" font-size="11" fill="#56657a">Drops: all-missing or unsampled sites</text>
 </g>
 <g data-stage="likelihood">

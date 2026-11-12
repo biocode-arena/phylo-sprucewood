@@ -22,23 +22,12 @@ Rank 2 of 24 in the phylo Software Ranking, feed of 2026-11-11.
 
 *Figure 1. How Sprucewood works. Steps of the default run in the benchmark, summarised by an LLM from the benchmarked source, each anchored to code lines. Tags name the ontology slot. ◆ step uses a method outside the reference library (figure 2).*
 
-Sprucewood compresses alignment columns into weighted patterns and starts from a neighbor-joining tree.
-It fits a general time-reversible model for DNA and uses the LG substitution matrix with fixed LG frequencies for proteins.
-Each pattern receives a fitted rate from 24 categories.
-Likelihood calculations use Felsenstein pruning, cached directional vectors, SIMD instructions and OpenMP.
-The search tests subtree pruning and regrafting moves, applies improving moves sequentially and refines branch lengths and rate categories.
-Iterated local search then perturbs several tree regions, repeats local moves and keeps or reverts each changed region in turn according to its effect on total likelihood.
-The default analysis has no partitions or model selection; the optional four-category gamma mixture is off.
-Internal time budgets are 2700 seconds for up to 2500 taxa and 14400 seconds for larger inputs.
-The long-range move radius and the iterated-search time budget depend on measured run time.
-If the tree program exits with an error after writing a checkpoint tree, the wrapper keeps that tree, skips its retry with the portable build and exits zero.
-The harness then scores that tree as a normal result.
-The program may switch to a single-precision build or reduce site patterns when its memory estimate is high.
-The safeguard reads /proc/meminfo and tries to read cgroup memory limits.
-Those cgroup paths are absent from the standard evaluation sandbox.
-The harness still enforces the class memory cap.
-An AI static source review also found an unsynchronized shared timeout flag and unchecked output-write results.
-These risks remain in the frozen source.
+- Build a neighbor-joining start from weighted alignment patterns
+- Use a fitted general time-reversible DNA model or LG with fixed LG frequencies, assigning rates from 24 categories
+- Refine subtree pruning and regrafting moves, then perturb and re-search tree regions by iterated local search
+- Default to no partitions or model selection, with the optional four-category gamma mixture off
+- Allow a single-precision build or fewer site patterns when estimated memory use is high
+- Retain a checkpoint tree after a program error, skipping the portable-build retry and reporting success
 
 ## Design compared with established tools
 

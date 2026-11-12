@@ -274,7 +274,7 @@
     {
       "id": "patterns",
       "title": "Compress weighted patterns",
-      "detail": "Merge paired-hash patterns; try float above 60 % RAM or 10 GB; thin above 80 % RAM, keeping ≥100.",
+      "detail": "Merge by hash pairs; try single precision above 60 % RAM or 10 GB; thin above 80 % RAM, keep ≥100 patterns.",
       "methods": [],
       "condition": "If ≥4 taxa",
       "drops": "all-missing or unsampled sites",
